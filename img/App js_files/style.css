@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Montseratt", sans-serif;
+    background-color: fuchsia;
+}
+.container{
+    position: absolute;
+  background-color: pink;
+ top: 50%;
+ left: 50%;
+ margin: 0 auto;
+
+}
+.memes{
+ border-color: pink;
+}
+button{
+    font-size: 20px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    align-items: center;
+    margin: 0 auto;
+}

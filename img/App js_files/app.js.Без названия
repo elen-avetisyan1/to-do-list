@@ -1,0 +1,12 @@
+const memeContainer = document.querySelector(".container");
+const url = ("https://api.imgflip.com/get_memes");
+const buttonEL = document.getElementById("button");
+
+
+aysnc function readMeme(url){
+    const resp = await fetch(url){
+       
+     const respData = await resp.json();
+    showMovies(respData);
+    }
+}
